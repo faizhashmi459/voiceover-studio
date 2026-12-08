@@ -1,0 +1,14 @@
+VOICEOVER STUDIO - Mac (Apple Silicon M1-M5) setup
+==================================================
+1) Python install karo: https://www.python.org/downloads/macos/ (.pkg)
+2) Zip unzip karo, "USA-Voiceover-Tool" folder ko Documents mein rakh do.
+3) Terminal kholo aur yeh ek line chalao (Mac ki "damaged/unidentified" warning hatane ke liye):
+   xattr -dr com.apple.quarantine ~/Documents/USA-Voiceover-Tool
+4) "start.command" par RIGHT-CLICK -> Open -> Open.
+   Pehli dafa 2-5 minute setup hoga (internet chahiye).
+5) Browser mein tool khulega: http://localhost:7860
+   - Microsoft voices (English + Urdu Asad/Uzma) foran chalengi.
+   - "Studio" voices (Fenrir, Michael, Heart...) pehli dafa ~350 MB model
+     khud download karengi (models folder mein).
+6) Voiceover files "output" folder mein save hongi.
+7) Baad mein "USA Voiceover.app" ko Dock mein drag kar lo - ek click se chalega.

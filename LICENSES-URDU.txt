@@ -1,0 +1,27 @@
+URDU VOICES — NOTES
+===================
+Voices: Asad (male) and Uzma (female), Pakistani Urdu — Microsoft neural voices
+(ur-PK-AsadNeural, ur-PK-UzmaNeural).
+
+How they run: through "edge-tts", the same free library this tool already uses for
+Andrew HD and the other online voices. No API key, no account, no payment, no
+per-character billing. Needs internet while generating (like Andrew HD).
+
+Licenses / terms (separate for each part):
+- edge-tts library: LGPL-3.0 (https://github.com/rany2/edge-tts)
+- The voices themselves belong to Microsoft. edge-tts uses Microsoft Edge's
+  "Read Aloud" service; it is an unofficial client, and Microsoft publishes no
+  separate license for using these voices this way. This is the same situation as
+  Andrew HD, which the channel already uses.
+- No new Python packages were added for Urdu.
+
+Piper (Fasih / Aegis) was tried and removed on 12 Nov 2026 at the owner's request
+(pronunciation not good enough).
+
+Urdu pronunciation fix (26 Nov 2026)
+- Asad/Uzma ke liye script ko pehle saaf kiya jata hai: Arabic jaise dikhne wale
+  huroof (ي ك ه ى ة) ko sahi Urdu huroof (ی ک ہ ۃ) mein, tatweel/invisible
+  characters hata diye, airab ki safai (double airab, airab se pehle space).
+- Airab (zabar/zer/pesh/shadd/jazm) script mein rehte hain aur voice ko bheje jate hain.
+- Apni fix list: urdu-talaffuz.txt  (lafz = jaise bolna hai). Captions mein original lafz.
+- Backup: voiceover.py.backup-2026-11-26. No new packages.
